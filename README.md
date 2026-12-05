@@ -59,8 +59,9 @@ complex optical field and its intensity.
 | 🔁 **Reproducible** | every run writes its config, versions, hardware, runtime, memory, HDF5 fields and CSV metrics |
 | 🧪 **80 tests** | 58 physics/unit, 17 front-end (UI-driven), 5 browser end-to-end |
 
-It is Project 1 of a four-part computational-lithography portfolio. Project 3
-(lithography) reuses its Fourier-optics core.
+It is the first of a semiconductor-engineering portfolio. The
+[Computational Lithography Simulator](https://github.com/CommonCapital/Computational-Lithography-Simulator) reuses its Fourier-optics core (grid, Zernike polynomials,
+angular-spectrum propagator).
 
 ## Quick start
 
@@ -140,7 +141,7 @@ inside the analytic envelope w(z) and starts to diverge at the Rayleigh range z_
 
 ### 1. Scalar wave optics
 
-A monochromatic field $E(\mathbf r, t)=\mathrm{Re}\{U(\mathbf r)\,e^{-i\omega t}\}$ in a
+A monochromatic field $E(\mathbf r, t)=\mathrm{Re}\lbrace{}U(\mathbf r)\,e^{-i\omega t}\rbrace{}$ in a
 homogeneous medium satisfies the **Helmholtz equation**
 
 ```math
@@ -167,7 +168,7 @@ Decompose $U_0$ into plane waves with spatial frequencies $(f_x,f_y)$. Each plan
 travels independently and picks up the phase $k_z z$:
 
 ```math
-U(x,y,z)=\mathcal F^{-1}\!\left\{\mathcal F\{U_0\}(f_x,f_y)\;H(f_x,f_y)\right\},\qquad
+U(x,y,z)=\mathcal F^{-1}\!\left\lbrace{}\mathcal F\lbrace{}U_0\rbrace{}(f_x,f_y)\;H(f_x,f_y)\right\rbrace{},\qquad
 H=\exp\!\left(iz\sqrt{k^2-4\pi^2(f_x^2+f_y^2)}\right).
 ```
 
@@ -181,14 +182,14 @@ Expanding $r$ to second order in the transverse offsets gives the **Fresnel diff
 
 ```math
 U(x,y,z)=\frac{e^{ikz}}{i\lambda z}\iint U_0(\xi,\eta)\,
-\exp\!\left\{\frac{ik}{2z}\left[(x-\xi)^2+(y-\eta)^2\right]\right\}d\xi\,d\eta .
+\exp\!\left\lbrace{}\frac{ik}{2z}\left[(x-\xi)^2+(y-\eta)^2\right]\right\rbrace{}d\xi\,d\eta .
 ```
 
 Expanding the square shows that it is a single Fourier transform of the input multiplied by a chirp:
 
 ```math
 U(x,y,z)=\frac{e^{ikz}}{i\lambda z}\,e^{\frac{ik}{2z}(x^2+y^2)}\;
-\mathcal F\!\left\{U_0(\xi,\eta)\,e^{\frac{ik}{2z}(\xi^2+\eta^2)}\right\}\!\left(\frac{x}{\lambda z},\frac{y}{\lambda z}\right).
+\mathcal F\!\left\lbrace{}U_0(\xi,\eta)\,e^{\frac{ik}{2z}(\xi^2+\eta^2)}\right\rbrace{}\!\left(\frac{x}{\lambda z},\frac{y}{\lambda z}\right).
 ```
 
 ### 5. Fraunhofer (far field) and the Fresnel number
@@ -199,7 +200,7 @@ For an aperture of radius $a$, the input chirp is negligible when the **Fresnel 
 F=\frac{a^2}{\lambda z}\ll 1
 \quad\Longrightarrow\quad
 U(x,y,z)=\frac{e^{ikz}\,e^{\frac{ik}{2z}(x^2+y^2)}}{i\lambda z}\;
-\mathcal F\{U_0\}\!\left(\frac{x}{\lambda z},\frac{y}{\lambda z}\right).
+\mathcal F\lbrace{}U_0\rbrace{}\!\left(\frac{x}{\lambda z},\frac{y}{\lambda z}\right).
 ```
 
 The far-field pattern is the Fourier transform of the aperture.
@@ -259,7 +260,7 @@ Pupil phase $W(\rho,\theta)=\sum_j c_j Z_j(\rho,\theta)$ in waves RMS, with Noll
 
 ```math
 Z_j=\sqrt{n+1}\,R_n^{0}(\rho)\ (m=0),\qquad
-Z_j=\sqrt{2(n+1)}\,R_n^{|m|}(\rho)\,\{\cos,\sin\}(|m|\theta),
+Z_j=\sqrt{2(n+1)}\,R_n^{|m|}(\rho)\,\lbrace{}\cos,\sin\rbrace{}(|m|\theta),
 \qquad
 R_n^{m}(\rho)=\sum_{s=0}^{(n-m)/2}\frac{(-1)^s(n-s)!}{s!\left(\frac{n+m}{2}-s\right)!\left(\frac{n-m}{2}-s\right)!}\rho^{n-2s}.
 ```
@@ -285,7 +286,7 @@ flowchart LR
 **Discrete Fourier transform.** Arrays are indexed $[y,x]$ with the origin at index $N/2$. The continuous transform is approximated by
 
 ```math
-\mathcal F\{U\}(f_x,f_y)\approx \Delta x\,\Delta y\;\mathrm{fftshift}\!\left(\mathrm{FFT}\!\left[\mathrm{ifftshift}(U)\right]\right),
+\mathcal F\lbrace{}U\rbrace{}(f_x,f_y)\approx \Delta x\,\Delta y\;\mathrm{fftshift}\!\left(\mathrm{FFT}\!\left[\mathrm{ifftshift}(U)\right]\right),
 \qquad f_x=\frac{m}{N\Delta x}.
 ```
 
@@ -463,13 +464,15 @@ memory in `run.json`.
 ## Limitations
 
 * **Scalar, monochromatic, fully coherent light only.** There is no polarisation and no
-  high-NA vector effect. Partial coherence comes in Project 3.
+  high-NA vector effect. Partial coherence is modelled in the
+  [Computational Lithography Simulator](https://github.com/CommonCapital/Computational-Lithography-Simulator).
 * **Paraxial Fresnel and Fraunhofer.** Use the angular spectrum method for short distances or
   large angles.
 * **Periodic FFTs.** Results depend on padding and window size. The app and CLI warn when the
   sampling conditions above are broken.
 * **Thin-mask (Kirchhoff) apertures.** Effects within a few wavelengths of a real 3D edge need
-  a rigorous Maxwell solver (Project 2, FDTD).
+  a rigorous Maxwell solver such as the
+  [FDTD Electromagnetic Solver](https://github.com/CommonCapital/FDTD-Electromagnetic-Solver).
 * **Simulation only.** No laboratory data is included, and no result here should be read as
   experimental. Absolute power would need a calibrated source amplitude.
 * Runtimes are from one machine and are not portable benchmarks.

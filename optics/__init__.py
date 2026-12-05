@@ -1,4 +1,6 @@
-"""Scalar optical diffraction simulator (Project 1).
+"""Scalar optical diffraction simulator.
+
+Repository: https://github.com/CommonCapital/Optical-Diffraction-Simulator
 
 Public API::
 

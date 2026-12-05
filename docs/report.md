@@ -1,6 +1,6 @@
 # Scalar optical diffraction: accuracy and cost of four numerical propagators
 
-*Project 1 of the computational-physics and semiconductor-engineering portfolio.
+*Part of a semiconductor-engineering portfolio ([Optical Diffraction Simulator](https://github.com/CommonCapital/Optical-Diffraction-Simulator)).
 Technical report, December 2026. All results are from simulation with synthetic inputs.
 None of them are laboratory measurements.*
 
@@ -241,11 +241,11 @@ On-axis error against the exact RS result, with dx = 1 µm, N_fft = 1024 and z_c
 ## 6. Limitations
 
 * Scalar and paraxial (except the ASM and RS), with no polarisation, partial coherence or broadband light.
-  Partial coherence is added in Project 3.
+  Partial coherence is modelled in the [Computational Lithography Simulator](https://github.com/CommonCapital/Computational-Lithography-Simulator).
 * The ASM and Fresnel FFT use periodic convolution or DFT sampling. Results depend on padding, which is documented per run.
 * Runtimes are single-machine (M1, 8 GB) with no warm-up control beyond best-of-three. They are not portable benchmarks.
 * Thin-mask Kirchhoff apertures only. Near-field effects within a few wavelengths of real 3D apertures need
-  a rigorous solver (Project 2, FDTD).
+  a rigorous solver such as the [FDTD Electromagnetic Solver](https://github.com/CommonCapital/FDTD-Electromagnetic-Solver).
 * No laboratory validation was performed. The manual's optional low-power optical-bench check would need
   supervision and calibrated detection, and was not attempted.
 

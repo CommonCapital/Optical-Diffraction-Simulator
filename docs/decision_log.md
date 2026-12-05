@@ -1,4 +1,4 @@
-# Decision log: Project 1
+# Decision log: Optical Diffraction Simulator
 
 Entries record choices, failed approaches and fixes, in the order they happened.
 
