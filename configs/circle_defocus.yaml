@@ -1,0 +1,11 @@
+# Optional aberration: 0.25 waves RMS of defocus (Noll Z4) on the circular pupil.
+# Reference: exact on-axis Strehl ratio sinc^2(alpha/2) (see analytic.defocus_on_axis_strehl).
+name: circle_defocus
+wavelength: 532e-9
+grid: {n: 512, dx: 0.25e-6}   # fine grid: defocus phase varies fast at the edge
+source: {type: plane_wave}
+aperture: {type: circle, diameter: 100e-6, supersample: 4}
+aberration: {zernike: {4: 0.25}}
+propagation: {method: fresnel_fft, z: 0.5, pad_to: 4096}
+analysis: {reference: defocus, zoom: 12e-3}
+seed: 0

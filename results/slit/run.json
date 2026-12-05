@@ -1,0 +1,67 @@
+{
+  "timestamp_utc": "2026-12-05T13:15:18+00:00",
+  "git_commit": "unversioned",
+  "seed": 0,
+  "config": {
+    "name": "slit",
+    "wavelength": 6.33e-07,
+    "grid": {
+      "n": 512,
+      "dx": 1e-06
+    },
+    "source": {
+      "type": "plane_wave"
+    },
+    "aperture": {
+      "type": "rectangle",
+      "width_x": 5e-05,
+      "width_y": 0.0002
+    },
+    "propagation": {
+      "method": "fraunhofer_fft",
+      "z": 1.0,
+      "pad_to": 2048
+    },
+    "analysis": {
+      "reference": "rectangle",
+      "zoom": 0.04
+    },
+    "seed": 0
+  },
+  "versions": {
+    "python": "3.12.0",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "h5py": "3.16.0"
+  },
+  "hardware": {
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "machine": "arm64",
+    "processor": "arm",
+    "cpu_count": 8
+  },
+  "metrics": {
+    "method": "fraunhofer_fft",
+    "wavelength_m": 6.33e-07,
+    "z_m": 1.0,
+    "output_dx_m": 0.00030908203125,
+    "power_ratio_out_in": 1.0000000000000004,
+    "absolute_intensity_L2": 0.0004978922936977051,
+    "first_zero_x_ref_m": 0.01266,
+    "first_zero_x_num_m": 0.012660009498040227,
+    "first_zero_x_rel_error": 7.502401443587542e-07,
+    "runtime_s": 0.14019700000000057,
+    "peak_memory_MB": 256.06410217285156,
+    "name": "slit"
+  },
+  "sampling": {
+    "critical_distance": 0.003235387045813586,
+    "fresnel_fft_min_z": 0.003235387045813586,
+    "fresnel_fft_chirp_ok": true,
+    "angular_spectrum_chirp_ok": false,
+    "fresnel_output_spacing": 0.00030908203125,
+    "fresnel_number": null,
+    "far_field": null
+  }
+}

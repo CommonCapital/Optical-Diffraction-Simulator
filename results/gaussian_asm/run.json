@@ -1,0 +1,66 @@
+{
+  "timestamp_utc": "2026-12-05T13:15:17+00:00",
+  "git_commit": "unversioned",
+  "seed": 0,
+  "config": {
+    "name": "gaussian_asm",
+    "wavelength": 5.32e-07,
+    "grid": {
+      "n": 512,
+      "dx": 2e-06
+    },
+    "source": {
+      "type": "gaussian",
+      "waist": 5e-05
+    },
+    "aperture": {
+      "type": "none"
+    },
+    "propagation": {
+      "method": "angular_spectrum",
+      "z": 0.02,
+      "pad_to": 1024
+    },
+    "analysis": {
+      "reference": "gaussian"
+    },
+    "seed": 0
+  },
+  "versions": {
+    "python": "3.12.0",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "h5py": "3.16.0"
+  },
+  "hardware": {
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "machine": "arm64",
+    "processor": "arm",
+    "cpu_count": 8
+  },
+  "metrics": {
+    "method": "angular_spectrum",
+    "wavelength_m": 5.32e-07,
+    "z_m": 0.02,
+    "output_dx_m": 2e-06,
+    "power_ratio_out_in": 1.0000000000000004,
+    "complex_field_L2": 4.7580301022717385e-06,
+    "intensity_L2": 4.144623775853968e-06,
+    "beam_radius_num_m": 8.419183392005246e-05,
+    "beam_radius_ref_m": 8.419152135856818e-05,
+    "beam_radius_rel_error": 3.712505478377749e-06,
+    "runtime_s": 0.07198641700000508,
+    "peak_memory_MB": 80.00452423095703,
+    "name": "gaussian_asm"
+  },
+  "sampling": {
+    "critical_distance": 0.0038496240601503754,
+    "fresnel_fft_min_z": 0.0038496240601503754,
+    "fresnel_fft_chirp_ok": true,
+    "angular_spectrum_chirp_ok": false,
+    "fresnel_output_spacing": 1.0390625000000002e-05,
+    "fresnel_number": null,
+    "far_field": null
+  }
+}

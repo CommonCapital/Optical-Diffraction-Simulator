@@ -1,0 +1,2 @@
+method,wavelength_m,z_m,output_dx_m,power_ratio_out_in,runtime_s,peak_memory_MB,name
+fresnel_fft,5.32e-07,0.005,2.5976562500000005e-06,1.0,0.14324858300000187,256.1268997192383,circle_near_field

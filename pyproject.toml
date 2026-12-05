@@ -1,0 +1,63 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "optics-diffraction"
+version = "1.0.0"
+description = "Scalar optical diffraction simulator: Fresnel, Fraunhofer and angular-spectrum propagation with analytic validation"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "CommonCapital" }]
+requires-python = ">=3.11"
+keywords = ["optics", "diffraction", "fourier-optics", "fresnel", "fraunhofer",
+            "angular-spectrum", "simulation", "computational-physics"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Education",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+dependencies = ["numpy>=1.26", "scipy>=1.11", "matplotlib>=3.8", "h5py>=3.9",
+                "pyyaml>=6", "pandas>=2"]
+
+[project.urls]
+Homepage = "https://github.com/CommonCapital/Optical-Diffraction-Simulator"
+Repository = "https://github.com/CommonCapital/Optical-Diffraction-Simulator.git"
+Issues = "https://github.com/CommonCapital/Optical-Diffraction-Simulator/issues"
+Changelog = "https://github.com/CommonCapital/Optical-Diffraction-Simulator/blob/main/CHANGELOG.md"
+Documentation = "https://github.com/CommonCapital/Optical-Diffraction-Simulator#readme"
+
+[project.optional-dependencies]
+app = ["streamlit>=1.40"]
+dev = ["pytest>=8", "ruff>=0.6", "jupyter", "nbconvert", "ipykernel", "streamlit>=1.40",
+       "pytest-playwright>=0.5"]
+
+[project.scripts]
+optics = "optics.cli:main"
+
+[tool.setuptools]
+packages = ["optics"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["e2e: browser end-to-end tests of the Streamlit front end (need Playwright + a browser)"]
+addopts = "-m 'not e2e'"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+extend-exclude = ["notebooks"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "NPY"]
+ignore = ["E731", "E741"]  # lambdas as small references; physics names like I, l
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["B"]
+"experiments/*" = ["E402"]

@@ -1,0 +1,2 @@
+method,wavelength_m,z_m,output_dx_m,power_ratio_out_in,absolute_intensity_L2,first_zero_x_ref_m,first_zero_x_num_m,first_zero_x_rel_error,runtime_s,peak_memory_MB,name
+fraunhofer_fft,6.33e-07,1.0,0.00030908203125,1.0000000000000004,0.0004978922936977051,0.01266,0.012660009498040227,7.502401443587542e-07,0.14019700000000057,256.06410217285156,slit

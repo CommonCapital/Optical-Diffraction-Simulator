@@ -1,0 +1,2 @@
+method,wavelength_m,z_m,output_dx_m,power_ratio_out_in,complex_field_L2,intensity_L2,beam_radius_num_m,beam_radius_ref_m,beam_radius_rel_error,runtime_s,peak_memory_MB,name
+angular_spectrum,5.32e-07,0.02,2e-06,1.0000000000000004,4.7580301022717385e-06,4.144623775853968e-06,8.419183392005246e-05,8.419152135856818e-05,3.712505478377749e-06,0.07198641700000508,80.00452423095703,gaussian_asm

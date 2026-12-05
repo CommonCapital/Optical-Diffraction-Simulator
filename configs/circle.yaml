@@ -1,0 +1,14 @@
+# First benchmark from the manual: Airy pattern of a 100 um circular aperture.
+name: circle
+wavelength: 532e-9          # [m]
+grid: {n: 512, dx: 1.0e-6}  # 512 x 512 samples, 1 um spacing (512 um window)
+source: {type: plane_wave, amplitude: 1.0}
+aperture: {type: circle, diameter: 100e-6, supersample: 4}
+propagation:
+  method: fresnel_fft
+  z: 0.5                    # [m]
+  pad_to: 2048              # finer output sampling (0.130 mm); no extra physical resolution
+analysis:
+  reference: airy
+  zoom: 12e-3               # half-width of plotted output window [m]
+seed: 0

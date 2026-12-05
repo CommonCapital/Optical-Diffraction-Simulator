@@ -1,0 +1,2 @@
+method,wavelength_m,z_m,output_dx_m,power_ratio_out_in,fresnel_number,first_ring_ref_m,first_ring_num_m,first_ring_rel_error,peak_intensity_rel_error,compare_radius_m,normalized_intensity_L2,absolute_intensity_L2,runtime_s,peak_memory_MB,name
+fresnel_fft,5.32e-07,0.5,0.00051953125,0.9999999999999998,0.009398496240601503,0.0032443219107689022,0.003247628594763636,0.001019221916221695,0.00012293658755591075,0.009732965732306706,0.00016513519406103055,0.00012971599677411857,0.007038708999971277,16.03289794921875,circle_unpadded

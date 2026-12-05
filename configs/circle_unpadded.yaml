@@ -1,0 +1,9 @@
+# Same benchmark without zero padding: output spacing 0.520 mm.
+name: circle_unpadded
+wavelength: 532e-9
+grid: {n: 512, dx: 1.0e-6}
+source: {type: plane_wave}
+aperture: {type: circle, diameter: 100e-6, supersample: 4}
+propagation: {method: fresnel_fft, z: 0.5}
+analysis: {reference: airy, zoom: 12e-3}
+seed: 0

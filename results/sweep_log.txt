@@ -1,0 +1,190 @@
+[  1/180] D=50um wl=450nm z=0.005m dx=2.0um F=0.278 ring_err=1.64e-04
+[  2/180] D=50um wl=450nm z=0.005m dx=1.0um F=0.278 ring_err=7.57e-05
+[  3/180] D=50um wl=450nm z=0.005m dx=0.5um F=0.278 ring_err=8.26e-05
+[  4/180] D=50um wl=450nm z=0.05m dx=2.0um F=0.0278 ring_err=2.43e-04
+[  5/180] D=50um wl=450nm z=0.05m dx=1.0um F=0.0278 ring_err=1.97e-04
+[  6/180] D=50um wl=450nm z=0.05m dx=0.5um F=0.0278 ring_err=4.04e-05
+[  7/180] D=50um wl=450nm z=0.2m dx=2.0um F=0.00694 ring_err=2.46e-04
+[  8/180] D=50um wl=450nm z=0.2m dx=1.0um F=0.00694 ring_err=1.98e-04
+[  9/180] D=50um wl=450nm z=0.2m dx=0.5um F=0.00694 ring_err=4.01e-05
+[ 10/180] D=50um wl=450nm z=0.5m dx=2.0um F=0.00278 ring_err=2.46e-04
+[ 11/180] D=50um wl=450nm z=0.5m dx=1.0um F=0.00278 ring_err=1.98e-04
+[ 12/180] D=50um wl=450nm z=0.5m dx=0.5um F=0.00278 ring_err=4.01e-05
+[ 13/180] D=50um wl=450nm z=1.0m dx=2.0um F=0.00139 ring_err=2.46e-04
+[ 14/180] D=50um wl=450nm z=1.0m dx=1.0um F=0.00139 ring_err=1.98e-04
+[ 15/180] D=50um wl=450nm z=1.0m dx=0.5um F=0.00139 ring_err=4.01e-05
+[ 16/180] D=50um wl=532nm z=0.005m dx=2.0um F=0.235 ring_err=3.90e-05
+[ 17/180] D=50um wl=532nm z=0.005m dx=1.0um F=0.235 ring_err=1.13e-04
+[ 18/180] D=50um wl=532nm z=0.005m dx=0.5um F=0.235 ring_err=6.98e-05
+[ 19/180] D=50um wl=532nm z=0.05m dx=2.0um F=0.0235 ring_err=2.44e-04
+[ 20/180] D=50um wl=532nm z=0.05m dx=1.0um F=0.0235 ring_err=1.97e-04
+[ 21/180] D=50um wl=532nm z=0.05m dx=0.5um F=0.0235 ring_err=4.03e-05
+[ 22/180] D=50um wl=532nm z=0.2m dx=2.0um F=0.00587 ring_err=2.46e-04
+[ 23/180] D=50um wl=532nm z=0.2m dx=1.0um F=0.00587 ring_err=1.98e-04
+[ 24/180] D=50um wl=532nm z=0.2m dx=0.5um F=0.00587 ring_err=4.01e-05
+[ 25/180] D=50um wl=532nm z=0.5m dx=2.0um F=0.00235 ring_err=2.46e-04
+[ 26/180] D=50um wl=532nm z=0.5m dx=1.0um F=0.00235 ring_err=1.98e-04
+[ 27/180] D=50um wl=532nm z=0.5m dx=0.5um F=0.00235 ring_err=4.01e-05
+[ 28/180] D=50um wl=532nm z=1.0m dx=2.0um F=0.00117 ring_err=2.46e-04
+[ 29/180] D=50um wl=532nm z=1.0m dx=1.0um F=0.00117 ring_err=1.98e-04
+[ 30/180] D=50um wl=532nm z=1.0m dx=0.5um F=0.00117 ring_err=4.01e-05
+[ 31/180] D=50um wl=650nm z=0.005m dx=2.0um F=0.192 ring_err=5.95e-05
+[ 32/180] D=50um wl=650nm z=0.005m dx=1.0um F=0.192 ring_err=1.42e-04
+[ 33/180] D=50um wl=650nm z=0.005m dx=0.5um F=0.192 ring_err=5.96e-05
+[ 34/180] D=50um wl=650nm z=0.05m dx=2.0um F=0.0192 ring_err=2.45e-04
+[ 35/180] D=50um wl=650nm z=0.05m dx=1.0um F=0.0192 ring_err=1.98e-04
+[ 36/180] D=50um wl=650nm z=0.05m dx=0.5um F=0.0192 ring_err=4.02e-05
+[ 37/180] D=50um wl=650nm z=0.2m dx=2.0um F=0.00481 ring_err=2.46e-04
+[ 38/180] D=50um wl=650nm z=0.2m dx=1.0um F=0.00481 ring_err=1.98e-04
+[ 39/180] D=50um wl=650nm z=0.2m dx=0.5um F=0.00481 ring_err=4.01e-05
+[ 40/180] D=50um wl=650nm z=0.5m dx=2.0um F=0.00192 ring_err=2.46e-04
+[ 41/180] D=50um wl=650nm z=0.5m dx=1.0um F=0.00192 ring_err=1.98e-04
+[ 42/180] D=50um wl=650nm z=0.5m dx=0.5um F=0.00192 ring_err=4.01e-05
+[ 43/180] D=50um wl=650nm z=1.0m dx=2.0um F=0.000962 ring_err=2.46e-04
+[ 44/180] D=50um wl=650nm z=1.0m dx=1.0um F=0.000962 ring_err=1.98e-04
+[ 45/180] D=50um wl=650nm z=1.0m dx=0.5um F=0.000962 ring_err=4.01e-05
+[ 46/180] D=100um wl=450nm z=0.005m dx=2.0um F=1.11 ring_err=1.43e-01
+[ 47/180] D=100um wl=450nm z=0.005m dx=1.0um F=1.11 ring_err=1.44e-01
+[ 48/180] D=100um wl=450nm z=0.005m dx=0.5um F=1.11 ring_err=1.44e-01
+[ 49/180] D=100um wl=450nm z=0.05m dx=2.0um F=0.111 ring_err=1.76e-04
+[ 50/180] D=100um wl=450nm z=0.05m dx=1.0um F=0.111 ring_err=5.09e-05
+[ 51/180] D=100um wl=450nm z=0.05m dx=0.5um F=0.111 ring_err=4.50e-05
+[ 52/180] D=100um wl=450nm z=0.2m dx=2.0um F=0.0278 ring_err=1.93e-04
+[ 53/180] D=100um wl=450nm z=0.2m dx=1.0um F=0.0278 ring_err=4.49e-05
+[ 54/180] D=100um wl=450nm z=0.2m dx=0.5um F=0.0278 ring_err=4.33e-05
+[ 55/180] D=100um wl=450nm z=0.5m dx=2.0um F=0.0111 ring_err=1.94e-04
+[ 56/180] D=100um wl=450nm z=0.5m dx=1.0um F=0.0111 ring_err=4.45e-05
+[ 57/180] D=100um wl=450nm z=0.5m dx=0.5um F=0.0111 ring_err=4.32e-05
+[ 58/180] D=100um wl=450nm z=1.0m dx=2.0um F=0.00556 ring_err=1.94e-04
+[ 59/180] D=100um wl=450nm z=1.0m dx=1.0um F=0.00556 ring_err=4.45e-05
+[ 60/180] D=100um wl=450nm z=1.0m dx=0.5um F=0.00556 ring_err=4.31e-05
+[ 61/180] D=100um wl=532nm z=0.005m dx=2.0um F=0.94 ring_err=8.32e-01
+[ 62/180] D=100um wl=532nm z=0.005m dx=1.0um F=0.94 ring_err=8.31e-01
+[ 63/180] D=100um wl=532nm z=0.005m dx=0.5um F=0.94 ring_err=8.31e-01
+[ 64/180] D=100um wl=532nm z=0.05m dx=2.0um F=0.094 ring_err=1.81e-04
+[ 65/180] D=100um wl=532nm z=0.05m dx=1.0um F=0.094 ring_err=4.90e-05
+[ 66/180] D=100um wl=532nm z=0.05m dx=0.5um F=0.094 ring_err=4.45e-05
+[ 67/180] D=100um wl=532nm z=0.2m dx=2.0um F=0.0235 ring_err=1.93e-04
+[ 68/180] D=100um wl=532nm z=0.2m dx=1.0um F=0.0235 ring_err=4.48e-05
+[ 69/180] D=100um wl=532nm z=0.2m dx=0.5um F=0.0235 ring_err=4.32e-05
+[ 70/180] D=100um wl=532nm z=0.5m dx=2.0um F=0.0094 ring_err=1.94e-04
+[ 71/180] D=100um wl=532nm z=0.5m dx=1.0um F=0.0094 ring_err=4.45e-05
+[ 72/180] D=100um wl=532nm z=0.5m dx=0.5um F=0.0094 ring_err=4.31e-05
+[ 73/180] D=100um wl=532nm z=1.0m dx=2.0um F=0.0047 ring_err=1.94e-04
+[ 74/180] D=100um wl=532nm z=1.0m dx=1.0um F=0.0047 ring_err=4.45e-05
+[ 75/180] D=100um wl=532nm z=1.0m dx=0.5um F=0.0047 ring_err=4.31e-05
+[ 76/180] D=100um wl=650nm z=0.005m dx=2.0um F=0.769 ring_err=2.45e-03
+[ 77/180] D=100um wl=650nm z=0.005m dx=1.0um F=0.769 ring_err=9.60e-04
+[ 78/180] D=100um wl=650nm z=0.005m dx=0.5um F=0.769 ring_err=3.13e-04
+[ 79/180] D=100um wl=650nm z=0.05m dx=2.0um F=0.0769 ring_err=1.85e-04
+[ 80/180] D=100um wl=650nm z=0.05m dx=1.0um F=0.0769 ring_err=4.75e-05
+[ 81/180] D=100um wl=650nm z=0.05m dx=0.5um F=0.0769 ring_err=4.40e-05
+[ 82/180] D=100um wl=650nm z=0.2m dx=2.0um F=0.0192 ring_err=1.94e-04
+[ 83/180] D=100um wl=650nm z=0.2m dx=1.0um F=0.0192 ring_err=4.47e-05
+[ 84/180] D=100um wl=650nm z=0.2m dx=0.5um F=0.0192 ring_err=4.32e-05
+[ 85/180] D=100um wl=650nm z=0.5m dx=2.0um F=0.00769 ring_err=1.94e-04
+[ 86/180] D=100um wl=650nm z=0.5m dx=1.0um F=0.00769 ring_err=4.45e-05
+[ 87/180] D=100um wl=650nm z=0.5m dx=0.5um F=0.00769 ring_err=4.31e-05
+[ 88/180] D=100um wl=650nm z=1.0m dx=2.0um F=0.00385 ring_err=1.94e-04
+[ 89/180] D=100um wl=650nm z=1.0m dx=1.0um F=0.00385 ring_err=4.45e-05
+[ 90/180] D=100um wl=650nm z=1.0m dx=0.5um F=0.00385 ring_err=4.31e-05
+[ 91/180] D=150um wl=450nm z=0.005m dx=2.0um F=2.5 ring_err=2.08e-01
+[ 92/180] D=150um wl=450nm z=0.005m dx=1.0um F=2.5 ring_err=2.07e-01
+[ 93/180] D=150um wl=450nm z=0.005m dx=0.5um F=2.5 ring_err=2.08e-01
+[ 94/180] D=150um wl=450nm z=0.05m dx=2.0um F=0.25 ring_err=2.53e-05
+[ 95/180] D=150um wl=450nm z=0.05m dx=1.0um F=0.25 ring_err=9.82e-05
+[ 96/180] D=150um wl=450nm z=0.05m dx=0.5um F=0.25 ring_err=3.05e-05
+[ 97/180] D=150um wl=450nm z=0.2m dx=2.0um F=0.0625 ring_err=5.68e-05
+[ 98/180] D=150um wl=450nm z=0.2m dx=1.0um F=0.0625 ring_err=1.05e-04
+[ 99/180] D=150um wl=450nm z=0.2m dx=0.5um F=0.0625 ring_err=3.05e-05
+[100/180] D=150um wl=450nm z=0.5m dx=2.0um F=0.025 ring_err=5.84e-05
+[101/180] D=150um wl=450nm z=0.5m dx=1.0um F=0.025 ring_err=1.05e-04
+[102/180] D=150um wl=450nm z=0.5m dx=0.5um F=0.025 ring_err=3.06e-05
+[103/180] D=150um wl=450nm z=1.0m dx=2.0um F=0.0125 ring_err=5.87e-05
+[104/180] D=150um wl=450nm z=1.0m dx=1.0um F=0.0125 ring_err=1.05e-04
+[105/180] D=150um wl=450nm z=1.0m dx=0.5um F=0.0125 ring_err=3.06e-05
+[106/180] D=150um wl=532nm z=0.005m dx=2.0um F=2.11 ring_err=8.67e-01
+[107/180] D=150um wl=532nm z=0.005m dx=1.0um F=2.11 ring_err=8.64e-01
+[108/180] D=150um wl=532nm z=0.005m dx=0.5um F=2.11 ring_err=8.63e-01
+[109/180] D=150um wl=532nm z=0.05m dx=2.0um F=0.211 ring_err=3.53e-05
+[110/180] D=150um wl=532nm z=0.05m dx=1.0um F=0.211 ring_err=1.00e-04
+[111/180] D=150um wl=532nm z=0.05m dx=0.5um F=0.211 ring_err=3.05e-05
+[112/180] D=150um wl=532nm z=0.2m dx=2.0um F=0.0529 ring_err=5.73e-05
+[113/180] D=150um wl=532nm z=0.2m dx=1.0um F=0.0529 ring_err=1.05e-04
+[114/180] D=150um wl=532nm z=0.2m dx=0.5um F=0.0529 ring_err=3.05e-05
+[115/180] D=150um wl=532nm z=0.5m dx=2.0um F=0.0211 ring_err=5.85e-05
+[116/180] D=150um wl=532nm z=0.5m dx=1.0um F=0.0211 ring_err=1.05e-04
+[117/180] D=150um wl=532nm z=0.5m dx=0.5um F=0.0211 ring_err=3.06e-05
+[118/180] D=150um wl=532nm z=1.0m dx=2.0um F=0.0106 ring_err=5.87e-05
+[119/180] D=150um wl=532nm z=1.0m dx=1.0um F=0.0106 ring_err=1.05e-04
+[120/180] D=150um wl=532nm z=1.0m dx=0.5um F=0.0106 ring_err=3.06e-05
+[121/180] D=150um wl=650nm z=0.005m dx=2.0um F=1.73 ring_err=7.07e-01
+[122/180] D=150um wl=650nm z=0.005m dx=1.0um F=1.73 ring_err=7.07e-01
+[123/180] D=150um wl=650nm z=0.005m dx=0.5um F=1.73 ring_err=7.06e-01
+[124/180] D=150um wl=650nm z=0.05m dx=2.0um F=0.173 ring_err=4.33e-05
+[125/180] D=150um wl=650nm z=0.05m dx=1.0um F=0.173 ring_err=1.02e-04
+[126/180] D=150um wl=650nm z=0.05m dx=0.5um F=0.173 ring_err=3.05e-05
+[127/180] D=150um wl=650nm z=0.2m dx=2.0um F=0.0433 ring_err=5.78e-05
+[128/180] D=150um wl=650nm z=0.2m dx=1.0um F=0.0433 ring_err=1.05e-04
+[129/180] D=150um wl=650nm z=0.2m dx=0.5um F=0.0433 ring_err=3.05e-05
+[130/180] D=150um wl=650nm z=0.5m dx=2.0um F=0.0173 ring_err=5.86e-05
+[131/180] D=150um wl=650nm z=0.5m dx=1.0um F=0.0173 ring_err=1.05e-04
+[132/180] D=150um wl=650nm z=0.5m dx=0.5um F=0.0173 ring_err=3.06e-05
+[133/180] D=150um wl=650nm z=1.0m dx=2.0um F=0.00865 ring_err=5.87e-05
+[134/180] D=150um wl=650nm z=1.0m dx=1.0um F=0.00865 ring_err=1.05e-04
+[135/180] D=150um wl=650nm z=1.0m dx=0.5um F=0.00865 ring_err=3.06e-05
+[136/180] D=200um wl=450nm z=0.005m dx=2.0um F=4.44 ring_err=4.15e-01
+[137/180] D=200um wl=450nm z=0.005m dx=1.0um F=4.44 ring_err=4.15e-01
+[138/180] D=200um wl=450nm z=0.005m dx=0.5um F=4.44 ring_err=4.15e-01
+[139/180] D=200um wl=450nm z=0.05m dx=2.0um F=0.444 ring_err=1.58e-04
+[140/180] D=200um wl=450nm z=0.05m dx=1.0um F=0.444 ring_err=6.84e-05
+[141/180] D=200um wl=450nm z=0.05m dx=0.5um F=0.444 ring_err=5.16e-06
+[142/180] D=200um wl=450nm z=0.2m dx=2.0um F=0.111 ring_err=3.99e-05
+[143/180] D=200um wl=450nm z=0.2m dx=1.0um F=0.111 ring_err=3.41e-05
+[144/180] D=200um wl=450nm z=0.2m dx=0.5um F=0.111 ring_err=9.99e-06
+[145/180] D=200um wl=450nm z=0.5m dx=2.0um F=0.0444 ring_err=3.46e-05
+[146/180] D=200um wl=450nm z=0.5m dx=1.0um F=0.0444 ring_err=3.25e-05
+[147/180] D=200um wl=450nm z=0.5m dx=0.5um F=0.0444 ring_err=1.02e-05
+[148/180] D=200um wl=450nm z=1.0m dx=2.0um F=0.0222 ring_err=3.38e-05
+[149/180] D=200um wl=450nm z=1.0m dx=1.0um F=0.0222 ring_err=3.23e-05
+[150/180] D=200um wl=450nm z=1.0m dx=0.5um F=0.0222 ring_err=1.02e-05
+[151/180] D=200um wl=532nm z=0.005m dx=2.0um F=3.76 ring_err=7.31e-01
+[152/180] D=200um wl=532nm z=0.005m dx=1.0um F=3.76 ring_err=7.28e-01
+[153/180] D=200um wl=532nm z=0.005m dx=0.5um F=3.76 ring_err=7.27e-01
+[154/180] D=200um wl=532nm z=0.05m dx=2.0um F=0.376 ring_err=1.17e-04
+[155/180] D=200um wl=532nm z=0.05m dx=1.0um F=0.376 ring_err=5.64e-05
+[156/180] D=200um wl=532nm z=0.05m dx=0.5um F=0.376 ring_err=6.85e-06
+[157/180] D=200um wl=532nm z=0.2m dx=2.0um F=0.094 ring_err=3.81e-05
+[158/180] D=200um wl=532nm z=0.2m dx=1.0um F=0.094 ring_err=3.35e-05
+[159/180] D=200um wl=532nm z=0.2m dx=0.5um F=0.094 ring_err=1.01e-05
+[160/180] D=200um wl=532nm z=0.5m dx=2.0um F=0.0376 ring_err=3.43e-05
+[161/180] D=200um wl=532nm z=0.5m dx=1.0um F=0.0376 ring_err=3.24e-05
+[162/180] D=200um wl=532nm z=0.5m dx=0.5um F=0.0376 ring_err=1.02e-05
+[163/180] D=200um wl=532nm z=1.0m dx=2.0um F=0.0188 ring_err=3.37e-05
+[164/180] D=200um wl=532nm z=1.0m dx=1.0um F=0.0188 ring_err=3.23e-05
+[165/180] D=200um wl=532nm z=1.0m dx=0.5um F=0.0188 ring_err=1.02e-05
+[166/180] D=200um wl=650nm z=0.005m dx=2.0um F=3.08 ring_err=1.42e-03
+[167/180] D=200um wl=650nm z=0.005m dx=1.0um F=3.08 ring_err=4.58e-04
+[168/180] D=200um wl=650nm z=0.005m dx=0.5um F=3.08 ring_err=7.80e-05
+[169/180] D=200um wl=650nm z=0.05m dx=2.0um F=0.308 ring_err=8.62e-05
+[170/180] D=200um wl=650nm z=0.05m dx=1.0um F=0.308 ring_err=4.75e-05
+[171/180] D=200um wl=650nm z=0.05m dx=0.5um F=0.308 ring_err=8.09e-06
+[172/180] D=200um wl=650nm z=0.2m dx=2.0um F=0.0769 ring_err=3.66e-05
+[173/180] D=200um wl=650nm z=0.2m dx=1.0um F=0.0769 ring_err=3.31e-05
+[174/180] D=200um wl=650nm z=0.2m dx=0.5um F=0.0769 ring_err=1.01e-05
+[175/180] D=200um wl=650nm z=0.5m dx=2.0um F=0.0308 ring_err=3.40e-05
+[176/180] D=200um wl=650nm z=0.5m dx=1.0um F=0.0308 ring_err=3.24e-05
+[177/180] D=200um wl=650nm z=0.5m dx=0.5um F=0.0308 ring_err=1.02e-05
+[178/180] D=200um wl=650nm z=1.0m dx=2.0um F=0.0154 ring_err=3.37e-05
+[179/180] D=200um wl=650nm z=1.0m dx=1.0um F=0.0154 ring_err=3.23e-05
+[180/180] D=200um wl=650nm z=1.0m dx=0.5um F=0.0154 ring_err=1.02e-05
+n_cases                              180
+far_field_cases(F<0.1)               120
+far_field_max_ring_rel_error         0.0002464620307882425
+far_field_median_ring_rel_error      4.450968300374917e-05
+far_field_max_airy_norm_L2           0.0031501007025571447
+far_field_median_airy_norm_L2        0.00039626542954564886
+far_field_ring_pass(<3%)             120
+far_field_L2_pass(<5%)               120
+max_direct_vs_fft_L2                 8.933742429543776e-15
+max_abs_power_ratio_minus_1          6.661338147750939e-16

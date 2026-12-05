@@ -1,0 +1,9 @@
+# Gaussian beam (w0 = 50 um) propagated 20 mm with the angular spectrum method.
+name: gaussian_asm
+wavelength: 532e-9
+grid: {n: 512, dx: 2.0e-6}
+source: {type: gaussian, waist: 50e-6}
+aperture: {type: none}
+propagation: {method: angular_spectrum, z: 0.02, pad_to: 1024}
+analysis: {reference: gaussian}
+seed: 0

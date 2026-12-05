@@ -1,0 +1,9 @@
+# Near field (F ~ 0.94): Fresnel FFT is required; the Airy reference no longer applies.
+name: circle_near_field
+wavelength: 532e-9
+grid: {n: 512, dx: 0.5e-6}
+source: {type: plane_wave}
+aperture: {type: circle, diameter: 100e-6, supersample: 4}
+propagation: {method: fresnel_fft, z: 0.005, pad_to: 2048}
+analysis: {reference: none, zoom: 150e-6}
+seed: 0

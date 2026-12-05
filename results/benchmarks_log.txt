@@ -1,0 +1,36 @@
+circle.yaml                  done (0.135 s)
+circle_defocus.yaml          done (0.892 s)
+circle_near_field.yaml       done (0.143 s)
+circle_unpadded.yaml         done (0.007 s)
+gaussian_asm.yaml            done (0.072 s)
+slit.yaml                    done (0.140 s)
+                                    0                    1                       2                     3                  4               5
+config                    circle.yaml  circle_defocus.yaml  circle_near_field.yaml  circle_unpadded.yaml  gaussian_asm.yaml       slit.yaml
+method                    fresnel_fft          fresnel_fft             fresnel_fft           fresnel_fft   angular_spectrum  fraunhofer_fft
+wavelength_m                 0.000001             0.000001                0.000001              0.000001           0.000001        0.000001
+z_m                               0.5                  0.5                   0.005                   0.5               0.02             1.0
+output_dx_m                   0.00013              0.00026                0.000003               0.00052           0.000002        0.000309
+power_ratio_out_in                1.0                  1.0                     1.0                   1.0                1.0             1.0
+fresnel_number               0.009398                  NaN                     NaN              0.009398                NaN             NaN
+first_ring_ref_m             0.003244                  NaN                     NaN              0.003244                NaN             NaN
+first_ring_num_m             0.003244                  NaN                     NaN              0.003248                NaN             NaN
+first_ring_rel_error         0.000045                  NaN                     NaN              0.001019                NaN             NaN
+peak_intensity_rel_error     0.000123                  NaN                     NaN              0.000123                NaN             NaN
+compare_radius_m             0.009733                  NaN                     NaN              0.009733                NaN             NaN
+normalized_intensity_L2      0.000165                  NaN                     NaN              0.000165                NaN             NaN
+absolute_intensity_L2         0.00013                  NaN                     NaN               0.00013                NaN        0.000498
+runtime_s                    0.135106             0.892117                0.143249              0.007039           0.071986        0.140197
+peak_memory_MB             256.127762          1024.251961                256.1269             16.032898          80.004524      256.064102
+fresnel_fft_chirp_ok             True                 True                    True                  True               True            True
+defocus_waves_rms                 NaN                 0.25                     NaN                   NaN                NaN             NaN
+strehl_num                        NaN             0.020852                     NaN                   NaN                NaN             NaN
+strehl_ref                        NaN             0.020857                     NaN                   NaN                NaN             NaN
+strehl_rel_error                  NaN             0.000251                     NaN                   NaN                NaN             NaN
+complex_field_L2                  NaN                  NaN                     NaN                   NaN           0.000005             NaN
+intensity_L2                      NaN                  NaN                     NaN                   NaN           0.000004             NaN
+beam_radius_num_m                 NaN                  NaN                     NaN                   NaN           0.000084             NaN
+beam_radius_ref_m                 NaN                  NaN                     NaN                   NaN           0.000084             NaN
+beam_radius_rel_error             NaN                  NaN                     NaN                   NaN           0.000004             NaN
+first_zero_x_ref_m                NaN                  NaN                     NaN                   NaN                NaN         0.01266
+first_zero_x_num_m                NaN                  NaN                     NaN                   NaN                NaN         0.01266
+first_zero_x_rel_error            NaN                  NaN                     NaN                   NaN                NaN        0.000001

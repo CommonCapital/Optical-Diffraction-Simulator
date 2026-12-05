@@ -1,0 +1,72 @@
+{
+  "timestamp_utc": "2026-12-05T13:51:40+00:00",
+  "git_commit": "unversioned",
+  "seed": 0,
+  "config": {
+    "name": "circle",
+    "wavelength": 5.32e-07,
+    "grid": {
+      "n": 512,
+      "dx": 1e-06
+    },
+    "source": {
+      "type": "plane_wave",
+      "amplitude": 1.0
+    },
+    "aperture": {
+      "type": "circle",
+      "diameter": 0.0001,
+      "supersample": 4
+    },
+    "propagation": {
+      "method": "fresnel_fft",
+      "z": 0.5,
+      "pad_to": 2048
+    },
+    "analysis": {
+      "reference": "airy",
+      "zoom": 0.012
+    },
+    "seed": 0
+  },
+  "versions": {
+    "python": "3.12.0",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "h5py": "3.16.0"
+  },
+  "hardware": {
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "machine": "arm64",
+    "processor": "arm",
+    "cpu_count": 8
+  },
+  "metrics": {
+    "method": "fresnel_fft",
+    "wavelength_m": 5.32e-07,
+    "z_m": 0.5,
+    "output_dx_m": 0.0001298828125,
+    "power_ratio_out_in": 1.0,
+    "fresnel_number": 0.009398496240601503,
+    "first_ring_ref_m": 0.0032443219107689022,
+    "first_ring_num_m": 0.0032444663387254597,
+    "first_ring_rel_error": 4.4517147351513614e-05,
+    "peak_intensity_rel_error": 0.00012293658755591075,
+    "compare_radius_m": 0.009732965732306706,
+    "normalized_intensity_L2": 0.0001651990318334716,
+    "absolute_intensity_L2": 0.00012979484216940807,
+    "runtime_s": 0.20499012500022218,
+    "peak_memory_MB": 256.1278533935547,
+    "name": "circle"
+  },
+  "sampling": {
+    "critical_distance": 0.0038496240601503754,
+    "fresnel_fft_min_z": 0.00018796992481203006,
+    "fresnel_fft_chirp_ok": true,
+    "angular_spectrum_chirp_ok": false,
+    "fresnel_output_spacing": 0.0001298828125,
+    "fresnel_number": 0.009398496240601503,
+    "far_field": true
+  }
+}

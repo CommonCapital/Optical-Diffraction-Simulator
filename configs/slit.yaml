@@ -1,0 +1,9 @@
+# Rectangular aperture (50 x 200 um) -> sinc^2 x sinc^2 far field.
+name: slit
+wavelength: 633e-9
+grid: {n: 512, dx: 1.0e-6}
+source: {type: plane_wave}
+aperture: {type: rectangle, width_x: 50e-6, width_y: 200e-6}
+propagation: {method: fraunhofer_fft, z: 1.0, pad_to: 2048}
+analysis: {reference: rectangle, zoom: 40e-3}
+seed: 0

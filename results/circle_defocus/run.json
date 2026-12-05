@@ -1,0 +1,72 @@
+{
+  "timestamp_utc": "2026-12-05T13:15:02+00:00",
+  "git_commit": "unversioned",
+  "seed": 0,
+  "config": {
+    "name": "circle_defocus",
+    "wavelength": 5.32e-07,
+    "grid": {
+      "n": 512,
+      "dx": 2.5e-07
+    },
+    "source": {
+      "type": "plane_wave"
+    },
+    "aperture": {
+      "type": "circle",
+      "diameter": 0.0001,
+      "supersample": 4
+    },
+    "aberration": {
+      "zernike": {
+        "4": 0.25
+      }
+    },
+    "propagation": {
+      "method": "fresnel_fft",
+      "z": 0.5,
+      "pad_to": 4096
+    },
+    "analysis": {
+      "reference": "defocus",
+      "zoom": 0.012
+    },
+    "seed": 0
+  },
+  "versions": {
+    "python": "3.12.0",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "h5py": "3.16.0"
+  },
+  "hardware": {
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "machine": "arm64",
+    "processor": "arm",
+    "cpu_count": 8
+  },
+  "metrics": {
+    "method": "fresnel_fft",
+    "wavelength_m": 5.32e-07,
+    "z_m": 0.5,
+    "output_dx_m": 0.000259765625,
+    "power_ratio_out_in": 1.0,
+    "defocus_waves_rms": 0.25,
+    "strehl_num": 0.020852128564345766,
+    "strehl_ref": 0.020857357323505767,
+    "strehl_rel_error": 0.00025069135456144356,
+    "runtime_s": 0.892116666999982,
+    "peak_memory_MB": 1024.2519607543945,
+    "name": "circle_defocus"
+  },
+  "sampling": {
+    "critical_distance": 0.0004812030075187969,
+    "fresnel_fft_min_z": 4.6992481203007515e-05,
+    "fresnel_fft_chirp_ok": true,
+    "angular_spectrum_chirp_ok": false,
+    "fresnel_output_spacing": 0.000259765625,
+    "fresnel_number": 0.009398496240601503,
+    "far_field": true
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "timestamp_utc": "2026-12-05T13:00:13+00:00",
+  "git_commit": "unversioned",
+  "seed": null,
+  "config": {
+    "L_in": 0.000256,
+    "L_pad": 0.002048,
+    "D": [
+      5e-05,
+      0.0001,
+      0.00015,
+      0.0002
+    ],
+    "wavelength": [
+      4.5e-07,
+      5.32e-07,
+      6.5e-07
+    ],
+    "z": [
+      0.005,
+      0.05,
+      0.2,
+      0.5,
+      1.0
+    ],
+    "dx": [
+      2e-06,
+      1e-06,
+      5e-07
+    ],
+    "aperture_supersample": 4
+  },
+  "versions": {
+    "python": "3.12.0",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "h5py": "3.16.0"
+  },
+  "hardware": {
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "machine": "arm64",
+    "processor": "arm",
+    "cpu_count": 8
+  },
+  "summary": {
+    "n_cases": 180,
+    "far_field_cases(F<0.1)": 120,
+    "far_field_max_ring_rel_error": 0.0002464620307882425,
+    "far_field_median_ring_rel_error": 4.450968300374917e-05,
+    "far_field_max_airy_norm_L2": 0.0031501007025571447,
+    "far_field_median_airy_norm_L2": 0.00039626542954564886,
+    "far_field_ring_pass(<3%)": 120,
+    "far_field_L2_pass(<5%)": 120,
+    "max_direct_vs_fft_L2": 8.933742429543776e-15,
+    "max_abs_power_ratio_minus_1": 6.661338147750939e-16
+  }
+}

@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Optical Diffraction Simulator: Fresnel, Fraunhofer and angular-spectrum propagation with analytic validation"
+type: software
+authors:
+  - name: "CommonCapital"
+version: 1.0.0
+date-released: 2026-12-05
+license: MIT
+repository-code: "https://github.com/CommonCapital/Optical-Diffraction-Simulator"
+url: "https://github.com/CommonCapital/Optical-Diffraction-Simulator"
+keywords:
+  - Fourier optics
+  - scalar diffraction
+  - angular spectrum method
+  - Fresnel propagation
+  - computational physics
+abstract: >-
+  A tested Python library and interactive Streamlit app that propagates
+  monochromatic, coherent, scalar optical fields with direct Fresnel quadrature,
+  single-FFT Fresnel, Fraunhofer and (band-limited) angular-spectrum methods,
+  validated against Airy, sinc², Gaussian-beam, Rayleigh–Sommerfeld and
+  defocus-Strehl closed forms.
